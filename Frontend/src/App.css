@@ -1,0 +1,39 @@
+/* src/App.css */
+#root {
+  width: 300px;
+  padding: 15px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 12px;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  border-color: #ff0000;
+}
+
+button:disabled {
+  background-color: #ccc;
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
